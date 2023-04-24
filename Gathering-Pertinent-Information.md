@@ -21,3 +21,8 @@ Images of the bots:
 ![download](https://user-images.githubusercontent.com/130853159/232880108-e17a6fae-ecb6-49c1-b509-e9e7f1c21cd9.jpg)
 ![download](https://user-images.githubusercontent.com/130853159/232880729-aa2f1b71-c3ac-4f1d-888f-f03cdc1aad5b.jpg)
 ![images](https://user-images.githubusercontent.com/130853159/232883406-4aaa2e67-99f7-456a-9cce-a562ab9bbe8d.jpg)
+
+
+Our selected idea:
+
+![expo upl](https://user-images.githubusercontent.com/130853159/234083637-c5769acd-657e-47e2-982e-89d1ff19a090.jpg)
