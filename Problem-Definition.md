@@ -1,0 +1,3 @@
+# Problem Definition
+
+Design an aesthetically pleasing balancing machine and entertain the user. It should balance the wheel of diameter 16cm and stick of the length 30cm on it. It should be fixed and balance the stick and wheel untill it is switched off. It should indicate the user when it is switched on and instruct the user.The dimensions of the bot should be 1.5*1.5*1.5 feet. Its budget should not exceed Rs.3000.
