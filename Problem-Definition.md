@@ -23,6 +23,10 @@ Self balancing machine
 
 ## 1.2 Basic Survey and requirements
   Table 2: Observation from a literature survey
+|Sl No|Observation from surveys|Requirements|
+|-----|------------------------|------------|
+|1|
+|2|
 
 ## 1.3 Identifying Client's Objectives
             Table 3: Objectives identified
