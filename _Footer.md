@@ -1,4 +1,4 @@
-# 6.Motor sizing and battery sizing
+  6.Motor sizing and battery sizing
 
 # Motor sizing and Battery sizing
 
