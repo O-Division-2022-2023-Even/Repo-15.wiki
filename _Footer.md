@@ -1,1 +1,1 @@
-## 6.1 Motor sizing
+# 6.1 Motor sizing
